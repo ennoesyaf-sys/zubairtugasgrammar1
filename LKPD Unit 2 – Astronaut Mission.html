@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>LKPD Unit 2 – Astronaut Mission</title>
+<meta name="claude:search" content="Slide interaktif bahasa Inggris Unit 2 tentang pertanyaan am/is/are, bertema anak laki-laki astronot di luar angkasa. Satu soal per slide dengan petunjuk, kunci jawaban setelah menjawab, skor akumulasi, dan tombol kirim hasil ke WhatsApp. Tampilan galaksi gelap dengan huruf besar untuk HP.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:dark;--bg1:#0b1437;--bg2:#1d1b5a;--card:#18215a;--card2:#222d78;--text:#f4f6ff;--muted:#b9c2f0;--accent:#ffb020;--accent2:#4fd1ff;--good:#6ee7a0;--line:#5a68c8;--ink:#2a1a00}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;font-family:'Nunito','Segoe UI',Verdana,Arial,sans-serif;font-size:18px;line-height:1.55;color:var(--text);background:var(--bg1);background-image:radial-gradient(2px 2px at 20px 30px,#fff,transparent),radial-gradient(2px 2px at 90px 120px,#ffe9a8,transparent),radial-gradient(1.5px 1.5px at 160px 70px,#fff,transparent),radial-gradient(2px 2px at 220px 160px,#bfe9ff,transparent),linear-gradient(180deg,var(--bg1),var(--bg2));background-size:260px 200px,260px 200px,260px 200px,260px 200px,100% 100%}
+.wrap{max-width:640px;margin:0 auto;padding:14px 14px 40px}
+.hero{font-size:60px;text-align:center;line-height:1.1;margin-top:10px}
+h1{font-size:27px;margin:6px 0 2px;color:var(--accent);text-align:center}
+.sub{color:var(--muted);text-align:center;margin:0 0 14px}
+.card{background:var(--card);border:2px solid var(--line);border-radius:20px;padding:16px;margin:14px 0}
+label{font-weight:800;color:var(--accent2);display:block;margin-bottom:6px}
+input{font:inherit;width:100%;padding:12px 14px;border-radius:12px;border:2px solid var(--line);background:var(--card2);color:var(--text);font-weight:700}
+.how{color:var(--muted);font-size:17px;margin:12px 0}
+button,.btn{font:inherit;font-weight:800;font-size:18px;width:100%;min-height:54px;border:0;border-radius:16px;background:var(--accent);color:var(--ink);cursor:pointer;margin-top:10px;display:flex;align-items:center;justify-content:center;text-decoration:none;text-align:center}
+.bar{display:flex;justify-content:space-between;gap:8px;font-weight:800;font-size:16px;color:var(--muted)}
+.sc{color:var(--accent)}
+.prog{height:10px;border-radius:99px;background:var(--card2);margin:8px 0 4px;overflow:hidden}
+.prog i{display:block;height:100%;background:var(--accent);border-radius:99px}
+.cnt{color:var(--accent2);font-weight:800;font-size:16px}
+.cue{background:var(--card2);border-left:6px solid var(--accent);border-radius:12px;padding:10px 14px;margin:10px 0;font-size:17px}
+.cue b{color:var(--accent)}
+.q{font-size:22px;font-weight:800;margin:12px 0}
+.opt{background:var(--card2);color:var(--text);border:2px solid var(--line);font-size:19px;justify-content:flex-start;text-align:left;padding:10px 16px;margin-top:10px}
+.opt.ok{background:#1f7a4d;border-color:#8df0a8;color:#fff}
+.opt.no{background:#8a2c3a;border-color:#ff9aa8;color:#fff}
+.opt:disabled{cursor:default;opacity:1}
+.key{background:var(--card2);border-radius:12px;padding:10px 14px;margin-top:12px}
+.key b{color:var(--good)}
+.big{font-size:54px;font-weight:800;color:var(--accent);text-align:center;line-height:1.1}
+.lst{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin:10px 0}
+.lst span{text-align:center;border-radius:10px;padding:6px 0;font-weight:800;font-size:16px}
+.lst .g{background:#1f7a4d}.lst .r{background:#8a2c3a}
+.wa{background:#25d366;color:#05381b}
+.box{background:var(--card2);border-radius:14px;padding:12px 14px;margin:10px 0}
+.box b{color:var(--accent)}
+.home{width:auto;min-height:38px;font-size:15px;margin:0;padding:4px 12px;background:var(--card2);color:var(--text);border:2px solid var(--line);border-radius:12px}
+.home2{background:var(--card2);color:var(--text);border:2px solid var(--line)}
+</style>
+</head>
+<body><div class="wrap"><div id="app"></div></div>
+<script>
+(function(){
+var D={"title": "LKPD Unit 2 – Astronaut Mission", "sub": "Unit 2 · am / is / are (questions)", "emoji": "👨‍🚀🚀🪐", "intro": "Jawab 20 soal. Baca <b>petunjuk</b> dulu, lalu pilih satu jawaban. Jawaban tidak bisa diubah. Kunci jawaban muncul setelah kamu menjawab.", "name": "Abdurrahman Zubair Syafrudin", "qs": [{"c": "Where = di mana → jawab dengan tempat.", "q": "“Where’s Sam’s helmet?”", "a": "In the rocket.", "w": ["Yes, I am.", "Silver.", "He’s 12."]}, {"c": "Is + it (the moon) → jawab Yes, it is. / No, it isn’t.", "q": "“Is the moon far from Earth?”", "a": "Yes, it is.", "w": ["Yes, I am.", "Yes, they are.", "In space."]}, {"c": "Are you … ? → kamu menjawab sebagai diri sendiri: I am.", "q": "“Are you ready for the mission?”", "a": "Yes, I am.", "w": ["Yes, you are.", "Yes, he is.", "Yes, it is."]}, {"c": "What colour → jawab dengan warna.", "q": "“What colour is the spaceship?”", "a": "Silver.", "w": ["Yes, it is.", "In the garage.", "He’s 12."]}, {"c": "Who = siapa → jawab dengan orang.", "q": "“Who’s that man?”", "a": "He’s our captain.", "w": ["In the rocket.", "Silver.", "No, it isn’t."]}, {"c": "How old → jawab dengan umur.", "q": "“How old is the astronaut?”", "a": "He’s 12.", "w": ["He’s our captain.", "In the rocket.", "Yes, he is."]}, {"c": "Urutan: is + subjek + sisanya.", "q": "Susun: is / in space / the rocket", "a": "Is the rocket in space?", "w": ["Is in space the rocket?", "The rocket is in space?", "Are the rocket in space?"]}, {"c": "your friends = banyak → pakai are di depan.", "q": "Susun: are / your friends / ready", "a": "Are your friends ready?", "w": ["Are ready your friends?", "Is your friends ready?", "Your friends are ready?"]}, {"c": "Kata tanya dulu, lalu are + subjek.", "q": "Susun: where / the astronauts / are", "a": "Where are the astronauts?", "w": ["Where the astronauts are?", "Where are astronauts the?", "Are where the astronauts?"]}, {"c": "Why dulu, lalu are + you.", "q": "Susun: you / are / scared / why", "a": "Why are you scared?", "w": ["Why you are scared?", "Are why you scared?", "You are why scared?"]}, {"c": "Menanyakan nama → What.", "q": "___ is your name?  (I’m Leo.)", "a": "What", "w": ["Who", "Where", "How"]}, {"c": "Menanyakan umur → How old.", "q": "___ old is Leo?  (He’s 11.)", "a": "How", "w": ["What", "Who", "Where"]}, {"c": "Menanyakan kabar → How.", "q": "___ are your parents?  (They’re fine, thank you.)", "a": "How", "w": ["What", "Who", "Where"]}, {"c": "Menanyakan warna → What colour.", "q": "___ colour are the stars?  (They’re white.)", "a": "What", "w": ["Who", "Where", "How"]}, {"c": "Is the moon … ? → jawab dengan it. Bulan bukan bintang, jadi No.", "q": "“Is the moon a star?”", "a": "No, it isn’t.", "w": ["No, I’m not.", "No, it aren’t.", "Yes, it isn’t."]}, {"c": "Mars and Venus = they → Yes, they are.", "q": "“Are Mars and Venus planets?”", "a": "Yes, they are.", "w": ["Yes, it is.", "Yes, they is.", "Yes, we are."]}, {"c": "rockets = they. Roket itu cepat, jadi No.", "q": "“Are rockets slow?”", "a": "No, they aren’t.", "w": ["No, it isn’t.", "Yes, they aren’t.", "No, they isn’t."]}, {"c": "Are you … ? → jawab dengan I. Bentuk singkatnya I’m not.", "q": "“Are you in space now?”", "a": "No, I’m not.", "w": ["No, I amn’t.", "No, you aren’t.", "Yes, I’m not."]}, {"c": "Jawaban menyebut umur → pertanyaannya How old.", "q": "Leo: “I’m 11.”  Pertanyaannya?", "a": "How old are you?", "w": ["Where are you from?", "What’s your name?", "Are you a student?"]}, {"c": "Yes, he is. → pertanyaannya Is he … ? atau Is + nama orang.", "q": "Leo: “Yes, he is.”  Pertanyaannya?", "a": "Is Rio your best friend?", "w": ["Are you hungry?", "Where is Rio?", "Are you Rio’s friend?"]}]};
+var N=D.qs.length,PTS=100/N,WA='6281291042989';
+var st={i:-1,right:0,res:[],name:D.name,locked:false};
+var app=document.getElementById('app');
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t}return a}
+D.qs.forEach(function(q){q.opts=shuffle([q.a].concat(q.w))});
+function score(){return Math.round(st.right*PTS)}
+function home(){st.i=-1;st.right=0;st.res=[];st.locked=false;D.qs.forEach(function(q){q.opts=shuffle([q.a].concat(q.w))});intro()}
+function brief(){
+  app.innerHTML='<div class="hero">📘</div><h1>Ingat Dulu!</h1><p class="sub">Unit 2 · am / is / are (questions)</p><div class="card">'+
+  '<div class="box"><b>Positive:</b> You <b>are</b> ready.<br><b>Question:</b> <b>Are</b> you ready?</div>'+
+  '<div class="box">Letakkan <b>am / is / are</b> di <b>depan</b>:<br>✅ <b>Is</b> your mother at home?<br>❌ Is at home your mother?</div>'+
+  '<div class="box"><b>Kata tanya:</b> What · Who · Where · How · Why<br>Where <b>is</b> the rocket? · How old <b>are</b> you?</div>'+
+  '<div class="box"><b>Jawaban singkat:</b><br>Yes, I <b>am</b>. / No, I’<b>m not</b>.<br>Yes, he/she/it <b>is</b>. / No, he/she/it <b>isn’t</b>.<br>Yes, we/you/they <b>are</b>. / No, we/you/they <b>aren’t</b>.</div>'+
+  '<button id="st" type="button">Siap, Mulai Soal ▶</button></div>';
+  window.scrollTo(0,0);
+  document.getElementById('st').onclick=function(){st.i=0;question()};
+}
+function intro(){
+  app.innerHTML='<div class="hero">'+D.emoji+'</div><h1>'+D.title+'</h1><p class="sub">'+D.sub+'</p>'+
+  '<div class="card"><label for="nm">Nama</label><input id="nm" type="text" value="'+esc(st.name)+'" autocomplete="name">'+
+  '<p class="how">'+D.intro+'</p><button id="go" type="button">Mulai Misi ▶</button></div>';
+  document.getElementById('go').onclick=function(){var v=document.getElementById('nm').value.trim();if(v)st.name=v;brief()};
+}
+function question(){
+  var q=D.qs[st.i];st.locked=false;
+  var h='<div class="bar"><span>👤 '+esc(st.name)+'</span><span class="sc">⭐ Skor: <span id="s">'+score()+'</span></span></div>'+
+  '<div class="prog"><i style="width:'+(st.i/N*100)+'%"></i></div><div class="cnt" style="display:flex;justify-content:space-between;align-items:center;gap:8px"><span>Soal '+(st.i+1)+' / '+N+'</span><button id="hm" class="home" type="button">🏠 Menu Awal</button></div>'+
+  '<div class="card"><div class="cue"><b>💡 Petunjuk:</b> '+esc(q.c)+'</div><div class="q">'+esc(q.q)+'</div>';
+  q.opts.forEach(function(o,k){h+='<button class="opt" type="button" data-k="'+k+'">'+esc(o)+'</button>'});
+  h+='<div id="fb"></div></div>';
+  app.innerHTML=h;window.scrollTo(0,0);
+  var hm=document.getElementById('hm'),sure=false;
+  hm.onclick=function(){if(!sure){sure=true;hm.textContent='Yakin? Skor diulang';return}home()};
+  var bs=app.querySelectorAll('.opt');
+  for(var k=0;k<bs.length;k++){bs[k].onclick=(function(b){return function(){choose(b)}})(bs[k])}
+}
+function choose(b){
+  if(st.locked)return;st.locked=true;
+  var q=D.qs[st.i],pick=q.opts[+b.getAttribute('data-k')],ok=pick===q.a;
+  if(ok)st.right++;
+  st.res.push({ok:ok,pick:pick,key:q.a});
+  var bs=app.querySelectorAll('.opt');
+  for(var k=0;k<bs.length;k++){bs[k].disabled=true;if(q.opts[k]===q.a)bs[k].classList.add('ok')}
+  if(!ok)b.classList.add('no');
+  document.getElementById('s').textContent=score();
+  var last=st.i===N-1;
+  document.getElementById('fb').innerHTML='<div class="key">'+(ok?'✅ <b>Benar!</b> +'+PTS+' poin':'❌ <b>Belum tepat.</b>')+
+  '<br>🔑 Kunci jawaban: <b>'+esc(q.a)+'</b><br><span style="color:var(--muted)">'+esc(q.c)+'</span></div>'+
+  '<button id="nx" type="button">'+(last?'Lihat Hasil 🏁':'Lanjut ▶')+'</button>';
+  document.getElementById('nx').onclick=function(){if(last)result();else{st.i++;question()}};
+  document.getElementById('nx').scrollIntoView({block:'nearest'});
+}
+function result(){
+  var sc=score(),wrong=[];
+  st.res.forEach(function(r,k){if(!r.ok)wrong.push(k+1)});
+  var msg='Hasil '+D.title+'\nNama: '+st.name+'\nSkor: '+sc+'/100\nBenar: '+st.right+' dari '+N+
+    '\nNomor salah: '+(wrong.length?wrong.join(', '):'tidak ada');
+  var url='https://wa.me/'+WA+'?text='+encodeURIComponent(msg);
+  var g='';st.res.forEach(function(r,k){g+='<span class="'+(r.ok?'g':'r')+'">'+(k+1)+(r.ok?' ✓':' ✗')+'</span>'});
+  app.innerHTML='<div class="hero">🏁</div><h1>Misi Selesai!</h1><p class="sub">'+esc(st.name)+'</p>'+
+  '<div class="card"><div class="big">'+sc+'<span style="font-size:24px"> / 100</span></div>'+
+  '<p style="text-align:center;margin:6px 0">Benar <b>'+st.right+'</b> dari '+N+' soal</p><div class="lst">'+g+'</div>'+
+  '<p class="how">Tekan tombol hijau. WhatsApp akan terbuka dengan hasil siap kirim ke 081291042989, lalu tekan Kirim di WhatsApp.</p>'+
+  '<a class="btn wa" href="'+url+'" target="_blank" rel="noopener">📲 Kirim Hasil ke WhatsApp</a><button id="hm" class="home2" type="button">🏠 Menu Awal</button></div>';document.getElementById('hm').onclick=home;
+  window.scrollTo(0,0);
+}
+intro();
+})();
+</script>
+</body></html>
